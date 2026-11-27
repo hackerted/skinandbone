@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --font-display: "Cormorant Garamond", "Noto Serif KR", Georgia, serif;
+  --font-kr: "Noto Serif KR", "Plus Jakarta Sans", sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #0a0b0e;
+  color: #f3f4f6;
+  font-family: var(--font-sans);
+}
+
+.font-display-cinema {
+  font-family: var(--font-display);
+}
+
+.font-kr-cinema {
+  font-family: var(--font-kr);
+}
+
+.font-mono-nums {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek scrollbar for shot rail */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Skin and Bone and Name — Three.js Music Video",
+  "description": "Interactive 3D Three.js music video for 이름으로 불러줘 (Skin and Bone and Name) featuring Soo-ah's White and Black rigged FBX performances, seven procedural environments, synced Korean/English lyrics, and WebM video capture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
